@@ -9,7 +9,16 @@
 	"id": "gael7soy.more_demons",
 	"name": "More Demons",
 	"developer": "Gael7Soy",
-	"description": "Adds 13 custom Demon faces with optional integration for Demons In Between, BetterInfo, and GDDL Integration. By Gael7Soy",
+	"description": "Adds 13 custom Demon faces with smart Demon search, language toggle, and optional integration for Demons In Between, BetterInfo, and GDDL Integration. By Gael7Soy",
+	"settings": {
+		"language": {
+			"name": "Language / Idioma",
+			"description": "Choose the mod language (English or Spanish) / Elige el idioma del mod",
+			"type": "string",
+			"default": "English",
+			"one-of": ["English", "Español"]
+		}
+	},
 	"dependencies": {
 		"hiimjustin000.demons_in_between": {
 			"version": ">=1.0.0",
@@ -42,3 +51,4 @@
 		]
 	}
 }
+
