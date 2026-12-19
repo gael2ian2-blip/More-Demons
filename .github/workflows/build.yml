@@ -15,7 +15,14 @@ jobs:
           submodules: recursive
 
       - name: Build Geode Mod
+        id: build
         uses: geode-sdk/build-geode-mod@main
         with:
-          project-path: default
-          sdk: 6.1.0
+          path: default
+          sdk: given
+
+      - name: Upload Mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: More-Demons-Windows
+          path: ${{ steps.build.outputs.build-output }}
