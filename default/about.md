@@ -13,11 +13,18 @@ We have added lots of demons! This mod does not require any other mods, so you d
 - **Tu Suegra Demon**
 - **Tu Suegro Demon**
 - **Tu Mama Demon**
+- **Glitch Demon**
+- **Cyber Demon**
+- **Alien Demon**
+- **Noob Demon**
+- **Baby Demon**
+
 ## How to Install
 1. **Download the mod.**
 2. **Extract the mod.**
 3. **Go to the settings and click "Open mods folder."**
-4. **Place the mod there.**
-5. **Restart the game.**
-6. **Enjoy the mod!**
+4. **Select the mod and drag it**
+5. **Place the mod there.**
+6. **Restart the game.**
+7. **Enjoy the mod!**
 Coming soon to the Geode catalog!
