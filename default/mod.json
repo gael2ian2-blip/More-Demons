@@ -1,17 +1,25 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		"mac": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
+	"version": "v1.0.0",
+	"id": "gael7soy.more_demons",
+	"name": "More Demons",
+	"developer": "Gael7Soy",
+	"description": "We have added lots of demons! This mod does not require any other mods, so you do not need to install anything else to use it. By Gael7Soy",
+	"resources": {
+		"sprites": [
+			"resources/supreme_demon-uhd.png",
+			"resources/ultimate_demon-uhd.png",
+			"resources/legendary_demon-uhd.png",
+			"resources/mythical_demon-uhd.png",
+			"resources/infinite_demon-uhd.png",
+			"resources/tu_suegra_demon-uhd.png",
+			"resources/tu_suegro_demon-uhd.png",
+			"resources/tu_mama_demon-uhd.png"
+		]
 	}
 }
