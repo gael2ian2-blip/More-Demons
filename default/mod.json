@@ -5,11 +5,25 @@
 		"android": "2.2091",
 		"mac": "2.2091"
 	},
-	"version": "v1.0.0",
+	"version": "v1.1.0",
 	"id": "gael7soy.more_demons",
 	"name": "More Demons",
 	"developer": "Gael7Soy",
-	"description": "We have added lots of demons! This mod does not require any other mods, so you do not need to install anything else to use it. By Gael7Soy",
+	"description": "Adds 13 custom Demon faces with optional integration for Demons In Between, BetterInfo, and GDDL. By Gael7Soy",
+	"dependencies": {
+		"hiimjustin000.demons_in_between": {
+			"version": ">=1.0.0",
+			"importance": "suggested"
+		},
+		"cvolton.betterinfo": {
+			"version": ">=4.0.0",
+			"importance": "suggested"
+		},
+		"b1rtek.gddl": {
+			"version": ">=1.0.0",
+			"importance": "suggested"
+		}
+	},
 	"resources": {
 		"sprites": [
 			"resources/supreme_demon-uhd.png",
@@ -19,7 +33,12 @@
 			"resources/infinite_demon-uhd.png",
 			"resources/tu_suegra_demon-uhd.png",
 			"resources/tu_suegro_demon-uhd.png",
-			"resources/tu_mama_demon-uhd.png"
+			"resources/tu_mama_demon-uhd.png",
+			"resources/glitch_demon-uhd.png",
+			"resources/cyber_demon-uhd.png",
+			"resources/alien_demon-uhd.png",
+			"resources/noob_demon-uhd.png",
+			"resources/baby_demon-uhd.png"
 		]
 	}
 }
