@@ -250,7 +250,6 @@ class $modify(MoreDemonsFilterLayer, DemonFilterSelectLayer) {
                 } else {
                     int idx = i - 8;
                     float x = ((idx % 3) - 1.0f) * 90.f;
-Usa el código con precaución.
 float y = (idx < 3) ? 28.f : -32.f;
 btn->setPosition({ x, y });
 menu2->addChild(btn);
