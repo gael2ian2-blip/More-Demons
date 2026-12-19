@@ -1,3 +1,8 @@
+# v1.0.3-beta.1
+- Assigned real Demon difficulty tiers (Easy, Medium, Hard, Insane, Extreme) to all 13 custom Demons!
+- Fixed Demon search filtering so clicking any Demon searches actual Demon levels of its tier.
+- Fixed "Espanol" language label and updated the mod description.
+
 # v1.0.3
 - Final polish and bug fixes to get the mod ready for the Geode Index!
 - Updated the mod icon border and cleaned up sprites.
