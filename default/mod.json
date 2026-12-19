@@ -16,7 +16,7 @@
 			"description": "Choose the mod language (English or Spanish) / Elige el idioma del mod",
 			"type": "string",
 			"default": "English",
-			"one-of": ["English", "Español"]
+			"one-of": ["English", "Espanol"]
 		}
 	},
 	"dependencies": {
