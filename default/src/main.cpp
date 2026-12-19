@@ -36,7 +36,7 @@ protected:
     CCMenu* m_resultsMenu = nullptr;
 
     bool isSpanish() {
-        return Mod::get()->getSettingValue<std::string>("language") == "Español";
+        return Mod::get()->getSettingValue<std::string>("language") == "Espanol";
     }
 
     std::string toLower(std::string s) {
@@ -127,9 +127,7 @@ protected:
         }
 
         if (exactMatch || matches.size() == 1) {
-            m_statusLabel->setString(
-                es ? "Demon encontrado:" : "Demon found:"
-            );
+            m_statusLabel->setString(es ? "Demon encontrado:" : "Demon found:");
         } else {
             m_statusLabel->setString(
                 es ? "Buscando Demons... Estos son los Demons parecidos:"
@@ -169,6 +167,7 @@ protected:
             [](auto*, bool btn2) {
                 if (btn2) {
                     auto searchObj = GJSearchObject::create(SearchType::Search);
+                    searchObj->m_difficulty = "-2";
                     searchObj->m_demonFilter = GJDifficulty::DemonExtreme;
                     auto scene = LevelBrowserLayer::scene(searchObj);
                     CCDirector::sharedDirector()->replaceScene(CCTransitionFade::create(0.5f, scene));
@@ -199,7 +198,7 @@ class $modify(MoreDemonsFilterLayer, DemonFilterSelectLayer) {
     };
 
     bool isSpanish() {
-        return Mod::get()->getSettingValue<std::string>("language") == "Español";
+        return Mod::get()->getSettingValue<std::string>("language") == "Espanol";
     }
 
     bool init() {
@@ -339,6 +338,7 @@ es ? "Buscar Niveles" : "Search Levels",
 [](auto*, bool btn2) {
 if (btn2) {
 auto searchObj = GJSearchObject::create(SearchType::Search);
+searchObj->m_difficulty = "-2";
 searchObj->m_demonFilter = GJDifficulty::DemonExtreme;
 auto scene = LevelBrowserLayer::scene(searchObj);
 CCDirector::sharedDirector()->replaceScene(CCTransitionFade::create(0.5f, scene));
