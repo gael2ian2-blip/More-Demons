@@ -1,3 +1,7 @@
+# v1.0.3-beta.2
+- Change the logo and... that’s it xD
+
+
 # v1.0.3-beta.1
 - Assigned real Demon difficulty tiers (Easy, Medium, Hard, Insane, Extreme) to all 13 custom Demons!
 - Fixed Demon search filtering so clicking any Demon searches actual Demon levels of its tier.
